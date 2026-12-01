@@ -1,7 +1,7 @@
 const works=[
- {id:'memorials',name:'Памятники из гранита',tag:'Основное направление',text:'Надгробные памятники из натурального гранита — под заказ.',source:'Пост №5, 25.03.2023',img:'https://sun9-54.userapi.com/s/v1/ig2/sAXLjflkeWjZGnHSjTYOE4bLOraRETgLjh0j2eg4iI3vgHhQQCfbdW1nYDexe0abZxZReBnlqDyEFFRgKgQT7F-B6dIcjQ.jpg'},
- {id:'fences',name:'Гранитные ограды',tag:'Благоустройство',text:'Ограды из гранита для оформления места захоронения.',source:'Пост №5, 25.03.2023',img:'https://sun9-62.userapi.com/s/v1/ig2/pbvgsUWWO-v1deYo2soPyWiVrbd1vVv4TOJVkj8pKgSNtSKxj7m5KErOv3jnE4eyXNNZqKiT4sTQzHcZP-K67g_VMqAviQ.jpg'},
- {id:'benches',name:'Лавочки из гранита',tag:'Дополнительно',text:'Гранитные лавочки как дополнительный элемент благоустройства.',source:'Пост №5, 25.03.2023',img:'https://sun9-55.userapi.com/s/v1/ig2/-TDQViGInrmGJ4XVFUQx6xlr_LaJiDoDjT5D2IKdjfWtjNjdiSHn1pHk_H5mm91BlHdbcY65cA2yd0bX7nqUr4t1.jpg'},
- {id:'countertops',name:'Столешницы из гранита',tag:'Изделия из камня',text:'Столешницы из гранита — одно из заявленных направлений.',source:'Пост №5, 25.03.2023',img:'https://sun9-64.userapi.com/s/v1/ig2/ig6IYD2GiVjoB5Tz-ytJT94tK-mwHRPOqL8i_53P2jwidA5J_YDoll8NvMwwhpAasWL40blsEV52COTE0IxI2X3e.jpg'}
+ {id:'memorials',name:'Памятники из гранита',tag:'Основное направление',text:'Надгробные памятники из натурального гранита — под заказ.',source:'Пост №5, 25.03.2023',img:'assets/memorial-prototype.png'},
+ {id:'fences',name:'Гранитные ограды',tag:'Благоустройство',text:'Ограды из гранита для оформления места захоронения.',source:'Пост №5, 25.03.2023',img:'assets/memorial-prototype.png'},
+ {id:'benches',name:'Лавочки из гранита',tag:'Дополнительно',text:'Гранитные лавочки как дополнительный элемент благоустройства.',source:'Пост №5, 25.03.2023',img:'assets/memorial-prototype.png'},
+ {id:'countertops',name:'Столешницы из гранита',tag:'Изделия из камня',text:'Столешницы из гранита — одно из заявленных направлений.',source:'Пост №5, 25.03.2023',img:'assets/memorial-prototype.png'}
 ];
 const testimonials=[['Татьяна Гончар','Отличный мастер.','Комментарий к посту №6'],['Алевтина Вольф','Бесподобно!','Комментарий к посту №49'],['Наталья Басырова','Большое спасибо за сделанную в работу!!!','Комментарий к посту №26']];
